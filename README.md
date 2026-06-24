@@ -74,7 +74,7 @@ CodeAlpha_HotelReservationSystem
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/CodeAlpha_HotelReservationSystem.git
+git clone https://github.com/mokshakamra/CodeAlpha_HotelReservationSystem.git
 ```
 
 ### Open in IntelliJ IDEA
